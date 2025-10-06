@@ -39,11 +39,11 @@ def harris_corner_detector(image, alpha=0.05, threshold=1e-3, window_size=3, sig
 
 # load input image
 img = util.img_as_float32( color.rgb2gray( io.imread('headshot.jpg') ) )
-img = transform.rescale(img, 1/3)
+# img = transform.rescale(img, 1/3)
 plt.imshow(img, cmap='gray')
 
 # Harris corner detection
-threshold=1e-3
+threshold=5e-2
 alpha=0.05
 window_size=3
 sigma=2.0
