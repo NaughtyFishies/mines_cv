@@ -62,7 +62,6 @@ plt.imshow(img, cmap='gray')
 plt.scatter(x, y, c='r', s=8)
 plt.axis('off')
 
-# --- Save the overlay ---
 plt.savefig("deliverables/cornersOverlayed.png", bbox_inches='tight', pad_inches=0, dpi=300)
 
 plt.imsave("deliverables/grayHeadshot.jpg", img, cmap='gray')
